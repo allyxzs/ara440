@@ -1,0 +1,9 @@
+#!/bin/sh
+# Lançador do ARA 440 Lupa: compila e roda a partir do código-fonte local.
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+ARA440_ROOT="$ROOT"
+ARA440_CWD="$PWD"
+export ARA440_ROOT ARA440_CWD
+cd "$ROOT"
+exec go run . "$@"
