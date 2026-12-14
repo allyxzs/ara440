@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" fill="#33220f"/>
+  <g transform="rotate(-4 120 120)">
+    <rect x="34" y="40" width="172" height="150" fill="#efe3c2" stroke="#c9b384" stroke-width="3"/>
+    <line x1="34" y1="76" x2="206" y2="76" stroke="#b3543f" stroke-width="3"/>
+    <line x1="52" y1="102" x2="188" y2="102" stroke="#cdbb8d" stroke-width="3"/>
+    <line x1="52" y1="128" x2="168" y2="128" stroke="#cdbb8d" stroke-width="3"/>
+    <line x1="52" y1="154" x2="180" y2="154" stroke="#cdbb8d" stroke-width="3"/>
+    <circle cx="58" cy="58" r="7" fill="#a52a1e"/>
+    <polyline points="58,58 120,96 182,58" fill="none" stroke="#a52a1e" stroke-width="3"/>
+    <circle cx="182" cy="58" r="7" fill="#c8922a"/>
+  </g>
+  <circle cx="128" cy="112" r="52" fill="#ffffff" fill-opacity="0.16" stroke="#8a6a35" stroke-width="13"/>
+  <line x1="166" y1="152" x2="210" y2="202" stroke="#5d3d1e" stroke-width="22" stroke-linecap="round"/>
+  <text x="128" y="126" text-anchor="middle" font-family="'Courier New', monospace" font-size="34" font-weight="bold" fill="#2e2114">440</text>
+</svg>
